@@ -52,8 +52,7 @@ def generate(data):
             eid = item.get('id') or 'E-' + hashlib.sha256((item['url'] + '\n' + item['title']).encode()).hexdigest()[:16]
             if not re.fullmatch(r'E-[A-Za-z0-9-]+', eid):
                 raise ValueError('Invalid event id')
-            if eid in events and events[eid]['title'] != item['title']:
-                raise ValueError('Conflicting event identity')
+            # Stable IDs represent an evolving event; the newest issue may refine its title.
             event = events.setdefault(eid, dict(item, issues=[]))
             # The newest issue supplies the current public summary.
             issues = event['issues']
