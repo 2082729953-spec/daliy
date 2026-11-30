@@ -1,21 +1,21 @@
 ---
 type: "source"
-title: "P0｜美团：餐饮版妙手向全国商家开放，覆盖报表与评价分析｜来源"
+title: "P0｜美团：三季报披露“妙手”已服务超200万商家，商家AI从工具走向经营执行｜来源"
 visibility: "public"
-url: "https://www.xinhuanet.com/tech/20261119/8d40fd52fedf405dbb5570b86a309f29/c.html"
-published_date: "2026-11-19"
-verification_status: "媒体报道已核对，平台原文未核对"
+url: "https://www.meituan.com/news/NN261127296001055"
+published_date: "2026-11-27"
+verification_status: "已直接核验美团官方新闻稿；覆盖规模、收入及同比为公司披露口径，未见商家效果对照数据"
 ---
 
-# P0｜美团：餐饮版妙手向全国商家开放，覆盖报表与评价分析｜来源
+# P0｜美团：三季报披露“妙手”已服务超200万商家，商家AI从工具走向经营执行｜来源
 
 ## 原文链接
 
-https://www.xinhuanet.com/tech/20261119/8d40fd52fedf405dbb5570b86a309f29/c.html
+https://www.meituan.com/news/NN261127296001055
 
 ## 核实状态
 
-媒体报道已核对，平台原文未核对
+已直接核验美团官方新闻稿；覆盖规模、收入及同比为公司披露口径，未见商家效果对照数据
 
 迁入来源链接不等于重新核实。本卡没有录入逐字引语。
 

@@ -28,6 +28,7 @@ visibility: "public"
 - [[E-tencent-q3-marketing-20261118|P0｜腾讯：三季度营销服务收入同比增长19%]]
 - [[E-kuaishou-yoola-20261117|P1｜快手：Yoola 内测互动玩法创作与广告分成]]
 - [[E-qianwen-brand-knowledge-20261118|P1｜阿里千问：电商版推出品牌知识库]]
-- [[E-meituan-catpaw-restaurant-20261119|P0｜美团：餐饮版妙手向全国商家开放，覆盖报表与评价分析]]
+- [[E-meituan-catpaw-restaurant-20261119|P0｜美团：三季报披露“妙手”已服务超200万商家，商家AI从工具走向经营执行]]
 - [[E-jd-osta-partnership-20261120|P1｜京东：与华为OSTA星芒合作，设定三年全品类销售目标]]
 - [[E-bilibili-q3-ads-20261124|P0｜B站：三季度广告收入30.9亿元，同比增长20%]]
+- [[E-oceanengine-qianchuan-chengfang-20261126|P0｜巨量千川：乘方产品手册更新，投放评估需区分综合成本与整体消耗]]

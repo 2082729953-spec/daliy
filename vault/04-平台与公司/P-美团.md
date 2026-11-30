@@ -23,5 +23,6 @@ visibility: "public"
 - [[E-syntun-d11-instant-retail-20261112|P0｜即时零售：第三方监测双11销售额891亿元，同比增长33%]]
 - [[E-20261116-xiaoxiang-chongqing|P1｜美团小象超市：媒体称重庆西南首家大店计划 11 月 20 日开业]]
 - [[E-meituan-dubai-winch-20261118|P1｜美团：索降无人机在迪拜亮相，航线计划近期投入使用]]
-- [[E-meituan-catpaw-restaurant-20261119|P0｜美团：餐饮版妙手向全国商家开放，覆盖报表与评价分析]]
+- [[E-meituan-catpaw-restaurant-20261119|P0｜美团：三季报披露“妙手”已服务超200万商家，商家AI从工具走向经营执行]]
 - [[E-meituan-hebei-winter-20261119|P0｜美团：河北冬游活动联动酒店、门票与餐饮，推出新手滑雪产品]]
+- [[E-platform-algorithm-negotiation-20261126|P1｜美团、淘宝闪购：媒体转述18家平台完成算法协商，外卖超时扣款取消]]

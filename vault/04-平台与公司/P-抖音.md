@@ -22,3 +22,4 @@ visibility: "public"
 - [[E-weiyu-douyin-d11-20261116|P1｜抖音：微雨女装用场景直播展示新中式商品]]
 - [[E-douyin-cross-category-incentive-20261117|P1｜抖音：跨类目老商新开店限时扶持启动]]
 - [[E-questmobile-d11-insight-20261119|P1｜QuestMobile：双11报告展示内容平台用户规模与投放差异]]
+- [[E-oceanengine-qianchuan-chengfang-20261126|P0｜巨量千川：乘方产品手册更新，投放评估需区分综合成本与整体消耗]]
