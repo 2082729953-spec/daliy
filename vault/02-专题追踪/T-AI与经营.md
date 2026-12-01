@@ -32,3 +32,5 @@ visibility: "public"
 - [[E-jd-osta-partnership-20261120|P1｜京东：与华为OSTA星芒合作，设定三年全品类销售目标]]
 - [[E-bilibili-q3-ads-20261124|P0｜B站：三季度广告收入30.9亿元，同比增长20%]]
 - [[E-oceanengine-qianchuan-chengfang-20261126|P0｜巨量千川：乘方产品手册更新，投放评估需区分综合成本与整体消耗]]
+- [[E-meituan-q3-localcommerce-20261127|P0｜美团三季报：核心本地商业转盈，外卖客单价回升且22万小店获支持]]
+- [[E-kuaishou-double12-brandads-20261126|P1｜快手磁力引擎：双12品牌广告指南组合AI问答样式、短剧中插与人群工具]]

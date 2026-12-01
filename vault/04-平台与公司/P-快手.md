@@ -17,3 +17,4 @@ visibility: "public"
 - [[E-kuaishou-q3-2026-20261119|P0｜快手：三季度线上营销服务收入同比下降11.1%]]
 - [[E-questmobile-d11-insight-20261119|P1｜QuestMobile：双11报告展示内容平台用户规模与投放差异]]
 - [[E-kuaishou-local-subsidy-20261124|P0｜快手：媒体称生活服务事业部撤销，并入电商与商业化事业部]]
+- [[E-kuaishou-double12-brandads-20261126|P1｜快手磁力引擎：双12品牌广告指南组合AI问答样式、短剧中插与人群工具]]

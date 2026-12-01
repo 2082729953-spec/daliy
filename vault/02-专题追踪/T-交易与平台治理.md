@@ -109,3 +109,6 @@ visibility: "public"
 - [[E-fliggy-winter-studytravel-20261124|P1｜飞猪：冬季研学供给上新，披露站内搜索热度增长]]
 - [[E-platform-algorithm-negotiation-20261126|P1｜美团、淘宝闪购：媒体转述18家平台完成算法协商，外卖超时扣款取消]]
 - [[E-temu-eu-consumer-commitments-20261126|P1｜Temu：向欧盟消费者保护机构承诺整改虚假折扣、逼单与强制游戏化]]
+- [[E-douyin-aftersales-dispute-20261130|P0｜抖音电商：发布售后争议处理总则，明确平台介入、举证与风险承担]]
+- [[E-wechatshop-yearend-campaign-20261127|P0｜微信小店：12.12及年终大促把跨店满减、直播激励与专属券绑定]]
+- [[E-douyin-yearend-newmerchant-20261127|P1｜抖音电商：年终狂欢季面向中小新商家开放专项政策]]

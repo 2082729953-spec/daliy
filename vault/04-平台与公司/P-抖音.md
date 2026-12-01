@@ -23,3 +23,5 @@ visibility: "public"
 - [[E-douyin-cross-category-incentive-20261117|P1｜抖音：跨类目老商新开店限时扶持启动]]
 - [[E-questmobile-d11-insight-20261119|P1｜QuestMobile：双11报告展示内容平台用户规模与投放差异]]
 - [[E-oceanengine-qianchuan-chengfang-20261126|P0｜巨量千川：乘方产品手册更新，投放评估需区分综合成本与整体消耗]]
+- [[E-douyin-aftersales-dispute-20261130|P0｜抖音电商：发布售后争议处理总则，明确平台介入、举证与风险承担]]
+- [[E-douyin-yearend-newmerchant-20261127|P1｜抖音电商：年终狂欢季面向中小新商家开放专项政策]]

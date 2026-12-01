@@ -26,3 +26,4 @@ visibility: "public"
 - [[E-meituan-catpaw-restaurant-20261119|P0｜美团：三季报披露“妙手”已服务超200万商家，商家AI从工具走向经营执行]]
 - [[E-meituan-hebei-winter-20261119|P0｜美团：河北冬游活动联动酒店、门票与餐饮，推出新手滑雪产品]]
 - [[E-platform-algorithm-negotiation-20261126|P1｜美团、淘宝闪购：媒体转述18家平台完成算法协商，外卖超时扣款取消]]
+- [[E-meituan-q3-localcommerce-20261127|P0｜美团三季报：核心本地商业转盈，外卖客单价回升且22万小店获支持]]
