@@ -112,3 +112,7 @@ visibility: "public"
 - [[E-douyin-aftersales-dispute-20261130|P0｜抖音电商：发布售后争议处理总则，明确平台介入、举证与风险承担]]
 - [[E-wechatshop-yearend-campaign-20261127|P0｜微信小店：12.12及年终大促把跨店满减、直播激励与专属券绑定]]
 - [[E-douyin-yearend-newmerchant-20261127|P1｜抖音电商：年终狂欢季面向中小新商家开放专项政策]]
+- [[E-douyin-cps-serviceprovider-20261201|P0｜抖音电商：CPS全店分成自12月1日起仅定向开放，退款订单影响服务费结算]]
+- [[E-douyin-passive-service-20261201|P0｜抖音电商：量化消极客服与工单逾期处置，售后运营进入可考核阶段]]
+- [[E-xiaohongshu-standard-express-20261201|P0｜小红书：官方直送“电商特惠”升级为“电商标快”，轻抛货成本需重算]]
+- [[E-meituan-fruit-quality-alliance-20261125|P1｜美团闪购：联合十余家产业伙伴成立鲜果品质联盟，竞争从速度转向商品标准]]

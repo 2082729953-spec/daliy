@@ -27,3 +27,4 @@ visibility: "public"
 - [[E-meituan-hebei-winter-20261119|P0｜美团：河北冬游活动联动酒店、门票与餐饮，推出新手滑雪产品]]
 - [[E-platform-algorithm-negotiation-20261126|P1｜美团、淘宝闪购：媒体转述18家平台完成算法协商，外卖超时扣款取消]]
 - [[E-meituan-q3-localcommerce-20261127|P0｜美团三季报：核心本地商业转盈，外卖客单价回升且22万小店获支持]]
+- [[E-meituan-fruit-quality-alliance-20261125|P1｜美团闪购：联合十余家产业伙伴成立鲜果品质联盟，竞争从速度转向商品标准]]
