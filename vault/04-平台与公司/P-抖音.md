@@ -28,3 +28,4 @@ visibility: "public"
 - [[E-douyin-cps-serviceprovider-20261201|P0｜抖音电商：CPS全店分成自12月1日起仅定向开放，退款订单影响服务费结算]]
 - [[E-douyin-passive-service-20261201|P0｜抖音电商：量化消极客服与工单逾期处置，售后运营进入可考核阶段]]
 - [[E-douyin-dougao-ai-terminal-20261125|P1｜抖音生活服务：媒体称“豆糕”AI一体机把助播、核销、收银与经营问答放进门店]]
+- [[E-douyin-material-composition-20261202|P1｜抖音电商：更新商品材质成分治理，平台可结合交易与消费者反馈识别风险]]

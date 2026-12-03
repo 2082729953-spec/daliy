@@ -35,3 +35,4 @@ visibility: "public"
 - [[E-meituan-q3-localcommerce-20261127|P0｜美团三季报：核心本地商业转盈，外卖客单价回升且22万小店获支持]]
 - [[E-kuaishou-double12-brandads-20261126|P1｜快手磁力引擎：双12品牌广告指南组合AI问答样式、短剧中插与人群工具]]
 - [[E-douyin-dougao-ai-terminal-20261125|P1｜抖音生活服务：媒体称“豆糕”AI一体机把助播、核销、收银与经营问答放进门店]]
+- [[E-meituan-intangible-food-commerce-20261201|P0｜美团：非遗美食专题、直播和商家工具联动，把文化内容转成到店经营入口]]

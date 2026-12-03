@@ -116,3 +116,7 @@ visibility: "public"
 - [[E-douyin-passive-service-20261201|P0｜抖音电商：量化消极客服与工单逾期处置，售后运营进入可考核阶段]]
 - [[E-xiaohongshu-standard-express-20261201|P0｜小红书：官方直送“电商特惠”升级为“电商标快”，轻抛货成本需重算]]
 - [[E-meituan-fruit-quality-alliance-20261125|P1｜美团闪购：联合十余家产业伙伴成立鲜果品质联盟，竞争从速度转向商品标准]]
+- [[E-wechatshop-creator-rating-content-20261201|P0｜微信小店：带货星级同时考核GMV、关注与内容等级，内容质量直接影响资源分配]]
+- [[E-taobao-instant-required-items-governance-20261201|P0｜淘宝闪购：治理把配送费或说明信息设为强制必选商品，违规将下架、置休与降权]]
+- [[E-wechatshop-socket-servicefee-20261201|P1｜微信小店：拟将插座类技术服务费由2%调至5%，结算时间决定适用费率]]
+- [[E-douyin-material-composition-20261202|P1｜抖音电商：更新商品材质成分治理，平台可结合交易与消费者反馈识别风险]]
