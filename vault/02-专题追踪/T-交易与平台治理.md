@@ -120,3 +120,8 @@ visibility: "public"
 - [[E-taobao-instant-required-items-governance-20261201|P0｜淘宝闪购：治理把配送费或说明信息设为强制必选商品，违规将下架、置休与降权]]
 - [[E-wechatshop-socket-servicefee-20261201|P1｜微信小店：拟将插座类技术服务费由2%调至5%，结算时间决定适用费率]]
 - [[E-douyin-material-composition-20261202|P1｜抖音电商：更新商品材质成分治理，平台可结合交易与消费者反馈识别风险]]
+- [[E-wechatshop-serviceprovider-incentive-20261203|P0｜微信小店：12月服务商激励同时覆盖新店拉新与老店增量，奖励与结算成交绑定]]
+- [[E-xiaohongshu-order-risk-review-20261204|P0｜小红书：异常订单先进入最长12小时风险审核，审核完成后再计算发货时效]]
+- [[E-eleme-fruit-size-guarantee-20261203|P0｜淘宝闪购：上线“果径无忧”，生鲜规格承诺进入凭证化、阶梯式售后]]
+- [[E-pdd-subsidy-dynamic-entry-20261129|P1｜拼多多：百亿补贴拟从一次报名转向持续动态考核，品质、履约和售后共同决定资格]]
+- [[E-douyin-inducement-review-governance-20261203|P1｜抖音电商：拟把利益诱导好评纳入虚假交易治理，评价运营不再只看数量]]

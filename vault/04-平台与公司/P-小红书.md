@@ -24,3 +24,4 @@ visibility: "public"
 - [[E-xhs-category-deposit-20261114|P1｜小红书：类目保证金标准修订版进入生效期]]
 - [[E-questmobile-d11-insight-20261119|P1｜QuestMobile：双11报告展示内容平台用户规模与投放差异]]
 - [[E-xiaohongshu-standard-express-20261201|P0｜小红书：官方直送“电商特惠”升级为“电商标快”，轻抛货成本需重算]]
+- [[E-xiaohongshu-order-risk-review-20261204|P0｜小红书：异常订单先进入最长12小时风险审核，审核完成后再计算发货时效]]
