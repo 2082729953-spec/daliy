@@ -125,3 +125,7 @@ visibility: "public"
 - [[E-eleme-fruit-size-guarantee-20261203|P0｜淘宝闪购：上线“果径无忧”，生鲜规格承诺进入凭证化、阶梯式售后]]
 - [[E-pdd-subsidy-dynamic-entry-20261129|P1｜拼多多：百亿补贴拟从一次报名转向持续动态考核，品质、履约和售后共同决定资格]]
 - [[E-douyin-inducement-review-governance-20261203|P1｜抖音电商：拟把利益诱导好评纳入虚假交易治理，评价运营不再只看数量]]
+- [[E-oceanengine-chengfang-cost-protection-20261204|P0｜巨量千川：发布“乘方”成本保障规则，ROI偏差达到阈值可获赠款补偿]]
+- [[E-douyin-risk-store-rule-20261204|P0｜抖音电商：风险店铺认定扩展至经营、交易、资金与外部投诉等综合信号]]
+- [[E-wechatshop-double12-incentive-20261204|P0｜微信小店：双12把跨店满减、直播大场与主播专属券组合为一套增长激励]]
+- [[E-taobao-flash-rider-friendly-community-20261203|P1｜淘宝闪购：计划新增3万个骑士友好社区，优化即时配送“最后100米”通行]]

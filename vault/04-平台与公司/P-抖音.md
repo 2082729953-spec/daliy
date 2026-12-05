@@ -30,3 +30,5 @@ visibility: "public"
 - [[E-douyin-dougao-ai-terminal-20261125|P1｜抖音生活服务：媒体称“豆糕”AI一体机把助播、核销、收银与经营问答放进门店]]
 - [[E-douyin-material-composition-20261202|P1｜抖音电商：更新商品材质成分治理，平台可结合交易与消费者反馈识别风险]]
 - [[E-douyin-inducement-review-governance-20261203|P1｜抖音电商：拟把利益诱导好评纳入虚假交易治理，评价运营不再只看数量]]
+- [[E-oceanengine-chengfang-cost-protection-20261204|P0｜巨量千川：发布“乘方”成本保障规则，ROI偏差达到阈值可获赠款补偿]]
+- [[E-douyin-risk-store-rule-20261204|P0｜抖音电商：风险店铺认定扩展至经营、交易、资金与外部投诉等综合信号]]
