@@ -37,3 +37,5 @@ visibility: "public"
 - [[E-douyin-dougao-ai-terminal-20261125|P1｜抖音生活服务：媒体称“豆糕”AI一体机把助播、核销、收银与经营问答放进门店]]
 - [[E-meituan-intangible-food-commerce-20261201|P0｜美团：非遗美食专题、直播和商家工具联动，把文化内容转成到店经营入口]]
 - [[E-jd-joyai-open-beta-20261203|P1｜京东：JoyAI取消邀请码，尝试把购物、外卖与生活服务转成可执行的AI入口]]
+- [[E-jiangxi-livestream-compliance-guide-20261204|P0｜直播营销：江西将平台、商家、直播间、主播和机构五类主体纳入合规责任链]]
+- [[E-douyin-jixing-local-creator-platform-20261126|P0｜抖音生活服务：上线“抖音集星”，把商家找达人、追投、履约与结算整合到一站式平台]]

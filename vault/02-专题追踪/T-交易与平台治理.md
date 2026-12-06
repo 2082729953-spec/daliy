@@ -129,3 +129,6 @@ visibility: "public"
 - [[E-douyin-risk-store-rule-20261204|P0｜抖音电商：风险店铺认定扩展至经营、交易、资金与外部投诉等综合信号]]
 - [[E-wechatshop-double12-incentive-20261204|P0｜微信小店：双12把跨店满减、直播大场与主播专属券组合为一套增长激励]]
 - [[E-taobao-flash-rider-friendly-community-20261203|P1｜淘宝闪购：计划新增3万个骑士友好社区，优化即时配送“最后100米”通行]]
+- [[E-wechatshop-damage-refund-revision-20261204|P0｜微信小店：拟按坏损数量自动折算退赔，售后成本从程度判断转向件数核算]]
+- [[E-tiktokshop-sea-entry-policy-20261204|P1｜TikTok Shop：明确东南亚跨境店无需邀请码，个体工商户可直接申请]]
+- [[E-1688-dayan-exit-rule-20261204|P1｜1688：大严选帮卖亮标品新增5日试用期，正式加入后90天内限制退出]]
