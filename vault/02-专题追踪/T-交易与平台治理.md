@@ -136,3 +136,8 @@ visibility: "public"
 - [[E-xiaohongshu-qianfan-blogger-seeding-20261203|P0｜小红书千帆：上线“博主种草”，把商品选取、博主匹配与笔记成交收进商家后台]]
 - [[E-wechat-live-fake-hot-sales-governance-20261203|P1｜微信直播：治理伪造官方标识与虚构热销氛围，处罚可延伸至降推荐、禁播和封号]]
 - [[E-beijing-snow-instant-retail-supply-20261206|P0｜北京降雪：即时零售订单走高，平台同步启用保供、骑手免责与争议订单兜底]]
+- [[E-douyin-product-quantity-limit-20261207|P0｜抖音电商：无销量、无编辑且无曝光满60天的商品将自动下架]]
+- [[E-wecom-risk-control-upgrade-20261206|P0｜企业微信：私域加粉与外挂治理趋严，扫码触达开始增加人工确认环节]]
+- [[E-secondhand-platform-tax-clarification-20261204|P0｜二手平台涉税口径明确：折价卖个人闲置通常无税，持续经营性销售按经营所得处理]]
+- [[E-kuaishou-yearend-shopping-festival-20261205|P1｜快手电商：年终购物狂欢节将消费券与原创短视频流量激励绑定]]
+- [[E-instant-retail-community-groupbuy-20261207|P0｜即时零售与社区团购边界松动：竞争从“快或省”转向商品、时效与履约方式组合]]

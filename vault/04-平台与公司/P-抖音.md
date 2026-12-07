@@ -35,3 +35,4 @@ visibility: "public"
 - [[E-douyin-jixing-local-creator-platform-20261126|P0｜抖音生活服务：上线“抖音集星”，把商家找达人、追投、履约与结算整合到一站式平台]]
 - [[E-douyin-yearend-campaign-20261205|P0｜抖音商城：年终狂欢季把平台消费券、直播激励与AI经营工具组合投入商家增长]]
 - [[E-douyin-after-sale-dispute-rule-20261130|P0｜抖音电商：商家安排上门取件后，运输损毁不再阻断消费者退款]]
+- [[E-douyin-product-quantity-limit-20261207|P0｜抖音电商：无销量、无编辑且无曝光满60天的商品将自动下架]]
