@@ -25,3 +25,4 @@ visibility: "public"
 - [[E-questmobile-d11-insight-20261119|P1｜QuestMobile：双11报告展示内容平台用户规模与投放差异]]
 - [[E-xiaohongshu-standard-express-20261201|P0｜小红书：官方直送“电商特惠”升级为“电商标快”，轻抛货成本需重算]]
 - [[E-xiaohongshu-order-risk-review-20261204|P0｜小红书：异常订单先进入最长12小时风险审核，审核完成后再计算发货时效]]
+- [[E-xiaohongshu-qianfan-blogger-seeding-20261203|P0｜小红书千帆：上线“博主种草”，把商品选取、博主匹配与笔记成交收进商家后台]]

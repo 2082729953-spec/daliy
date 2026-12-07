@@ -39,3 +39,4 @@ visibility: "public"
 - [[E-jd-joyai-open-beta-20261203|P1｜京东：JoyAI取消邀请码，尝试把购物、外卖与生活服务转成可执行的AI入口]]
 - [[E-jiangxi-livestream-compliance-guide-20261204|P0｜直播营销：江西将平台、商家、直播间、主播和机构五类主体纳入合规责任链]]
 - [[E-douyin-jixing-local-creator-platform-20261126|P0｜抖音生活服务：上线“抖音集星”，把商家找达人、追投、履约与结算整合到一站式平台]]
+- [[E-douyin-yearend-campaign-20261205|P0｜抖音商城：年终狂欢季把平台消费券、直播激励与AI经营工具组合投入商家增长]]

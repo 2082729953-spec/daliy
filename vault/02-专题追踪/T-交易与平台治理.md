@@ -132,3 +132,7 @@ visibility: "public"
 - [[E-wechatshop-damage-refund-revision-20261204|P0｜微信小店：拟按坏损数量自动折算退赔，售后成本从程度判断转向件数核算]]
 - [[E-tiktokshop-sea-entry-policy-20261204|P1｜TikTok Shop：明确东南亚跨境店无需邀请码，个体工商户可直接申请]]
 - [[E-1688-dayan-exit-rule-20261204|P1｜1688：大严选帮卖亮标品新增5日试用期，正式加入后90天内限制退出]]
+- [[E-douyin-after-sale-dispute-rule-20261130|P0｜抖音电商：商家安排上门取件后，运输损毁不再阻断消费者退款]]
+- [[E-xiaohongshu-qianfan-blogger-seeding-20261203|P0｜小红书千帆：上线“博主种草”，把商品选取、博主匹配与笔记成交收进商家后台]]
+- [[E-wechat-live-fake-hot-sales-governance-20261203|P1｜微信直播：治理伪造官方标识与虚构热销氛围，处罚可延伸至降推荐、禁播和封号]]
+- [[E-beijing-snow-instant-retail-supply-20261206|P0｜北京降雪：即时零售订单走高，平台同步启用保供、骑手免责与争议订单兜底]]

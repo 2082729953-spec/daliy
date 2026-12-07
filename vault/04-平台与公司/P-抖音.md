@@ -33,3 +33,5 @@ visibility: "public"
 - [[E-oceanengine-chengfang-cost-protection-20261204|P0｜巨量千川：发布“乘方”成本保障规则，ROI偏差达到阈值可获赠款补偿]]
 - [[E-douyin-risk-store-rule-20261204|P0｜抖音电商：风险店铺认定扩展至经营、交易、资金与外部投诉等综合信号]]
 - [[E-douyin-jixing-local-creator-platform-20261126|P0｜抖音生活服务：上线“抖音集星”，把商家找达人、追投、履约与结算整合到一站式平台]]
+- [[E-douyin-yearend-campaign-20261205|P0｜抖音商城：年终狂欢季把平台消费券、直播激励与AI经营工具组合投入商家增长]]
+- [[E-douyin-after-sale-dispute-rule-20261130|P0｜抖音电商：商家安排上门取件后，运输损毁不再阻断消费者退款]]

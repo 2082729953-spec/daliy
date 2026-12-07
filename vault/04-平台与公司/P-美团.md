@@ -29,3 +29,4 @@ visibility: "public"
 - [[E-meituan-q3-localcommerce-20261127|P0｜美团三季报：核心本地商业转盈，外卖客单价回升且22万小店获支持]]
 - [[E-meituan-fruit-quality-alliance-20261125|P1｜美团闪购：联合十余家产业伙伴成立鲜果品质联盟，竞争从速度转向商品标准]]
 - [[E-meituan-intangible-food-commerce-20261201|P0｜美团：非遗美食专题、直播和商家工具联动，把文化内容转成到店经营入口]]
+- [[E-beijing-snow-instant-retail-supply-20261206|P0｜北京降雪：即时零售订单走高，平台同步启用保供、骑手免责与争议订单兜底]]
