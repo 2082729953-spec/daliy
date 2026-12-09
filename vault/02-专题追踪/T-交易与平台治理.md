@@ -141,3 +141,8 @@ visibility: "public"
 - [[E-secondhand-platform-tax-clarification-20261204|P0｜二手平台涉税口径明确：折价卖个人闲置通常无税，持续经营性销售按经营所得处理]]
 - [[E-kuaishou-yearend-shopping-festival-20261205|P1｜快手电商：年终购物狂欢节将消费券与原创短视频流量激励绑定]]
 - [[E-instant-retail-community-groupbuy-20261207|P0｜即时零售与社区团购边界松动：竞争从“快或省”转向商品、时效与履约方式组合]]
+- [[E-douyin-cps-serviceprovider-rule-20261208|P0｜抖音电商：运营服务商CPS收紧准入，全店分成转为定向邀请]]
+- [[E-wechatshop-affiliate-institution-incentive-20261207|P0｜微信小店：推客带货机构12月可同时获得现金与电商成长卡激励]]
+- [[E-tiktokshop-sea-ahr-guide-20261207|P0｜TikTok Shop东南亚：AHR用90天滚动分数连接订单质量、活动资格与流量权限]]
+- [[E-1688-hit-product-package-sunset-20261207|P1｜1688：托管业务“打爆套餐”将下线，存量商品需在1月7日前完成经营迁移]]
+- [[E-taobao-flash-yearend-brand-campaign-20261207|P1｜淘宝闪购：联合多品牌启动“年终随便点”，覆盖零食、速食与个护即时需求]]
