@@ -146,3 +146,8 @@ visibility: "public"
 - [[E-tiktokshop-sea-ahr-guide-20261207|P0｜TikTok Shop东南亚：AHR用90天滚动分数连接订单质量、活动资格与流量权限]]
 - [[E-1688-hit-product-package-sunset-20261207|P1｜1688：托管业务“打爆套餐”将下线，存量商品需在1月7日前完成经营迁移]]
 - [[E-taobao-flash-yearend-brand-campaign-20261207|P1｜淘宝闪购：联合多品牌启动“年终随便点”，覆盖零食、速食与个护即时需求]]
+- [[E-wechatshop-potential-newmerchant-incentive-20261208|P0｜微信小店：服务商引入“潜力新商”最高可获1500点电商成长卡]]
+- [[E-wechatshop-fast-delivery-labels-20261209|P0｜微信小店：上线“明日达/后日达”标签，商家可用履约承诺换取转化信号]]
+- [[E-xiaohongshu-flash-rule-20261209|P0｜小红书：闪拍功能扩大支持类目，并以店铺分、保证金和违规记录控制准入]]
+- [[E-douyin-instant-flower-doublefestival-20261207|P0｜抖音即时零售：双旦鲜花大促按履约能力分层，配送半径最远20公里]]
+- [[E-tiktok-high-growth-30-20261209|P1｜TikTok发布High Growth 30：内容、搜索与自动投放覆盖从种草到线索成交]]

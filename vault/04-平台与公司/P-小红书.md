@@ -26,3 +26,4 @@ visibility: "public"
 - [[E-xiaohongshu-standard-express-20261201|P0｜小红书：官方直送“电商特惠”升级为“电商标快”，轻抛货成本需重算]]
 - [[E-xiaohongshu-order-risk-review-20261204|P0｜小红书：异常订单先进入最长12小时风险审核，审核完成后再计算发货时效]]
 - [[E-xiaohongshu-qianfan-blogger-seeding-20261203|P0｜小红书千帆：上线“博主种草”，把商品选取、博主匹配与笔记成交收进商家后台]]
+- [[E-xiaohongshu-flash-rule-20261209|P0｜小红书：闪拍功能扩大支持类目，并以店铺分、保证金和违规记录控制准入]]

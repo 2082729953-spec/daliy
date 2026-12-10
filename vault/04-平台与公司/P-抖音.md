@@ -37,3 +37,4 @@ visibility: "public"
 - [[E-douyin-after-sale-dispute-rule-20261130|P0｜抖音电商：商家安排上门取件后，运输损毁不再阻断消费者退款]]
 - [[E-douyin-product-quantity-limit-20261207|P0｜抖音电商：无销量、无编辑且无曝光满60天的商品将自动下架]]
 - [[E-douyin-cps-serviceprovider-rule-20261208|P0｜抖音电商：运营服务商CPS收紧准入，全店分成转为定向邀请]]
+- [[E-douyin-instant-flower-doublefestival-20261207|P0｜抖音即时零售：双旦鲜花大促按履约能力分层，配送半径最远20公里]]
