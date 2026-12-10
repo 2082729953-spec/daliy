@@ -38,3 +38,5 @@ visibility: "public"
 - [[E-douyin-product-quantity-limit-20261207|P0｜抖音电商：无销量、无编辑且无曝光满60天的商品将自动下架]]
 - [[E-douyin-cps-serviceprovider-rule-20261208|P0｜抖音电商：运营服务商CPS收紧准入，全店分成转为定向邀请]]
 - [[E-douyin-instant-flower-doublefestival-20261207|P0｜抖音即时零售：双旦鲜花大促按履约能力分层，配送半径最远20公里]]
+- [[E-douyin-merchant-experience-ai-service-20261209|P0｜抖音电商：拟将智能客服纳入店铺服务体验分考核]]
+- [[E-douyin-local-lead-ai-training-preciousmetal-20261210|P0｜抖音生活服务：AI技能培训与贵金属回收12月10日起可按线索服务商品经营]]

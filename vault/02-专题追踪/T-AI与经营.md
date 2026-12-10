@@ -40,3 +40,5 @@ visibility: "public"
 - [[E-jiangxi-livestream-compliance-guide-20261204|P0｜直播营销：江西将平台、商家、直播间、主播和机构五类主体纳入合规责任链]]
 - [[E-douyin-jixing-local-creator-platform-20261126|P0｜抖音生活服务：上线“抖音集星”，把商家找达人、追投、履约与结算整合到一站式平台]]
 - [[E-douyin-yearend-campaign-20261205|P0｜抖音商城：年终狂欢季把平台消费券、直播激励与AI经营工具组合投入商家增长]]
+- [[E-douyin-merchant-experience-ai-service-20261209|P0｜抖音电商：拟将智能客服纳入店铺服务体验分考核]]
+- [[E-douyin-local-lead-ai-training-preciousmetal-20261210|P0｜抖音生活服务：AI技能培训与贵金属回收12月10日起可按线索服务商品经营]]

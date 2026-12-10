@@ -1,21 +1,21 @@
 ---
 type: "source"
-title: "P0｜微信小店：拟按坏损数量自动折算退赔，售后成本从程度判断转向件数核算｜来源"
+title: "P0｜微信小店“坏损包退”进入公示阶段：部分类目拟按坏损数量自动折算退赔｜来源"
 visibility: "public"
-url: "https://dianshanghot.com/news/ecommerce/items/ubwqqzqu5x5p4ye3pf6z0e8c7"
-published_date: "2026-12-04"
-verification_status: "已核读公开聚合页及其微信小店规则中心原文入口；官方正文未由检索工具完整展开，当前为意见征集"
+url: "https://store.weixin.qq.com/chengzhang/article/wiki?category_key=growth_center_rule_for_store&docid=10466&nonce=2291282751379bd7"
+published_date: "2026-12-09"
+verification_status: "部分核实：经电商热点雷达公开转存核读微信小店规则中心公示并取得官方原文链接；官方页面本轮检索工具无法直接展开，规则尚待12月16日生效"
 ---
 
-# P0｜微信小店：拟按坏损数量自动折算退赔，售后成本从程度判断转向件数核算｜来源
+# P0｜微信小店“坏损包退”进入公示阶段：部分类目拟按坏损数量自动折算退赔｜来源
 
 ## 原文链接
 
-https://dianshanghot.com/news/ecommerce/items/ubwqqzqu5x5p4ye3pf6z0e8c7
+https://store.weixin.qq.com/chengzhang/article/wiki?category_key=growth_center_rule_for_store&docid=10466&nonce=2291282751379bd7
 
 ## 核实状态
 
-已核读公开聚合页及其微信小店规则中心原文入口；官方正文未由检索工具完整展开，当前为意见征集
+部分核实：经电商热点雷达公开转存核读微信小店规则中心公示并取得官方原文链接；官方页面本轮检索工具无法直接展开，规则尚待12月16日生效
 
 迁入来源链接不等于重新核实。本卡没有录入逐字引语。
 
