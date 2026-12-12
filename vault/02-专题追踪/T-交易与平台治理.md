@@ -153,3 +153,8 @@ visibility: "public"
 - [[E-tiktok-high-growth-30-20261209|P1｜TikTok发布High Growth 30：内容、搜索与自动投放覆盖从种草到线索成交]]
 - [[E-tiktokshop-canada-launch-20261209|P1｜TikTok Shop宣布2027年上半年进入加拿大，继续复制“内容—直播—交易”闭环]]
 - [[E-taobao-flash-northeast-ice-season-20261210|P1｜淘宝闪购启动东北冰雪季：用地域场景、红包与联名内容拉动即时消费]]
+- [[E-douyin-super-luckybag-rule-20261211|抖音电商：「超级福袋」新规生效，直播抽奖进入更强合规约束]]
+- [[E-wechatshop-jewelry-admission-20261211|微信小店：珠宝首饰准入与清退标准修订，质检和经营门槛前置]]
+- [[E-kuaishou-creator-false-claims-consultation-20261211|快手电商：征求达人虚假宣传细则修订意见，品牌合作话术需前置审查]]
+- [[E-jiangsu-platform-economy-policy-effective-20261211|江苏平台经济新政生效：明确支持本地生活、即时零售与平台商户服务]]
+- [[E-google-ucp-youtube-ads-checkout-20261210|Google：UCP站内结账扩展至YouTube广告，广告与交易进一步合流]]
