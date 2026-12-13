@@ -1,21 +1,21 @@
 ---
 type: "source"
-title: "P0｜抖音即时零售：双旦鲜花大促按履约能力分层，配送半径最远20公里｜来源"
+title: "抖音即时零售：双旦鲜花大促按履约质量分层，配送半径最高相差20倍｜来源"
 visibility: "public"
-url: "https://school.jinritemai.com/doudian/web/rules"
+url: "https://www.fuwushang365.com/article/shuangdan-xianhua-dacu-a-e-fenceng-peisong-xiane/"
 published_date: "2026-12-07"
-verification_status: "部分核实：抖音电商规则中心可确认公告标题与存在；活动周期、门店分层和管控细节经公开规则解读交叉核对，官方公告正文未能由本轮检索工具直接展开"
+verification_status: "待核实-官方公告标题可确认；正文细节通过第三方转存获取，未完整核读官方原文"
 ---
 
-# P0｜抖音即时零售：双旦鲜花大促按履约能力分层，配送半径最远20公里｜来源
+# 抖音即时零售：双旦鲜花大促按履约质量分层，配送半径最高相差20倍｜来源
 
 ## 原文链接
 
-https://school.jinritemai.com/doudian/web/rules
+https://www.fuwushang365.com/article/shuangdan-xianhua-dacu-a-e-fenceng-peisong-xiane/
 
 ## 核实状态
 
-部分核实：抖音电商规则中心可确认公告标题与存在；活动周期、门店分层和管控细节经公开规则解读交叉核对，官方公告正文未能由本轮检索工具直接展开
+待核实-官方公告标题可确认；正文细节通过第三方转存获取，未完整核读官方原文
 
 迁入来源链接不等于重新核实。本卡没有录入逐字引语。
 
