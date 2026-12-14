@@ -162,3 +162,7 @@ visibility: "public"
 - [[E-wechatshop-onsite-installation-beta-20261211|微信小店：上线「上门安装」测试，交易开始连接线下履约]]
 - [[E-1688-delivery-integrity-score-20261211|1688：拟新增「商品交付完好性评估」，退款质量将直接影响流量]]
 - [[E-alimama-violation-rule-20261211|阿里妈妈：拟调整违规积分与申诉规则，广告账户风控需重排]]
+- [[E-douyin-life-merchant-agreement-20261214|抖音生活服务商户协议今日生效：团购售卖之外，更强调POI、商品与核销责任]]
+- [[E-tiktokshop-sea-fee-guide-20261209|TikTok Shop东南亚五国费用指南：跨市场定价必须拆开佣金与交易手续费]]
+- [[E-wechatshop-tea-subcategories-effective-20261214|微信小店茗茶类目今日调整：新增茶粉、陈皮茶和莓茶三级类目]]
+- [[E-douyin-live-fake-hotsale-overlay-20261213|抖音电商上线直播间“虚假热销贴片”治理公告，具体处置口径待正文核验]]

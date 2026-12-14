@@ -42,3 +42,4 @@ visibility: "public"
 - [[E-douyin-yearend-campaign-20261205|P0｜抖音商城：年终狂欢季把平台消费券、直播激励与AI经营工具组合投入商家增长]]
 - [[E-douyin-merchant-experience-ai-service-20261209|P0｜抖音电商：拟将智能客服纳入店铺服务体验分考核]]
 - [[E-douyin-local-lead-ai-training-preciousmetal-20261210|P0｜抖音生活服务：AI技能培训与贵金属回收12月10日起可按线索服务商品经营]]
+- [[E-shanghai-geo-compliance-guide-20261209|上海发布商业营销GEO合规指引：虚假信源、隐藏指令和广告标识成为红线]]
