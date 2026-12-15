@@ -43,3 +43,6 @@ visibility: "public"
 - [[E-douyin-super-luckybag-rule-20261211|抖音电商：「超级福袋」新规生效，直播抽奖进入更强合规约束]]
 - [[E-douyin-life-merchant-agreement-20261214|抖音生活服务商户协议今日生效：团购售卖之外，更强调POI、商品与核销责任]]
 - [[E-douyin-live-fake-hotsale-overlay-20261213|抖音电商上线直播间“虚假热销贴片”治理公告，具体处置口径待正文核验]]
+- [[E-douyin-doubao-cofunded-coupon-20261214|抖音商城上线豆包混资券报名手册：跨应用补贴开始进入商家运营台账]]
+- [[E-douyin-12-industry-spec-proposals-20261214|抖音同日征求12类行业规范意见，本地生活服务被拆出单独治理]]
+- [[E-douyin-deposit-proposal-20261209|抖音拟调整部分类目保证金：高风险经营的资金门槛明显分层]]

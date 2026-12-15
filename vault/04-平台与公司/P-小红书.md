@@ -27,3 +27,4 @@ visibility: "public"
 - [[E-xiaohongshu-order-risk-review-20261204|P0｜小红书：异常订单先进入最长12小时风险审核，审核完成后再计算发货时效]]
 - [[E-xiaohongshu-qianfan-blogger-seeding-20261203|P0｜小红书千帆：上线“博主种草”，把商品选取、博主匹配与笔记成交收进商家后台]]
 - [[E-xiaohongshu-flash-rule-20261209|P0｜小红书：闪拍功能扩大支持类目，并以店铺分、保证金和违规记录控制准入]]
+- [[E-xhs-sample-service-rule-publicity-20261215|小红书新增样品服务管理规则进入公示，公示期至12月21日]]

@@ -166,3 +166,8 @@ visibility: "public"
 - [[E-tiktokshop-sea-fee-guide-20261209|TikTok Shop东南亚五国费用指南：跨市场定价必须拆开佣金与交易手续费]]
 - [[E-wechatshop-tea-subcategories-effective-20261214|微信小店茗茶类目今日调整：新增茶粉、陈皮茶和莓茶三级类目]]
 - [[E-douyin-live-fake-hotsale-overlay-20261213|抖音电商上线直播间“虚假热销贴片”治理公告，具体处置口径待正文核验]]
+- [[E-douyin-doubao-cofunded-coupon-20261214|抖音商城上线豆包混资券报名手册：跨应用补贴开始进入商家运营台账]]
+- [[E-douyin-12-industry-spec-proposals-20261214|抖音同日征求12类行业规范意见，本地生活服务被拆出单独治理]]
+- [[E-xhs-sample-service-rule-publicity-20261215|小红书新增样品服务管理规则进入公示，公示期至12月21日]]
+- [[E-wechat-mini-program-public-traffic-beta-20261211|微信内测品牌小程序接入小店公域搜索，成交仍跳回小程序]]
+- [[E-douyin-deposit-proposal-20261209|抖音拟调整部分类目保证金：高风险经营的资金门槛明显分层]]
