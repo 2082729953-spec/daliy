@@ -46,3 +46,4 @@ visibility: "public"
 - [[E-douyin-doubao-cofunded-coupon-20261214|抖音商城上线豆包混资券报名手册：跨应用补贴开始进入商家运营台账]]
 - [[E-douyin-12-industry-spec-proposals-20261214|抖音同日征求12类行业规范意见，本地生活服务被拆出单独治理]]
 - [[E-douyin-deposit-proposal-20261209|抖音拟调整部分类目保证金：高风险经营的资金门槛明显分层]]
+- [[E-douyin-newyear-festival-20261215|P0｜抖音商城发布2027年货节招商规则，12月15日启动报名]]
