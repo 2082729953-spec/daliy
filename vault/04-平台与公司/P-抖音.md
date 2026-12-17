@@ -47,3 +47,4 @@ visibility: "public"
 - [[E-douyin-12-industry-spec-proposals-20261214|抖音同日征求12类行业规范意见，本地生活服务被拆出单独治理]]
 - [[E-douyin-deposit-proposal-20261209|抖音拟调整部分类目保证金：高风险经营的资金门槛明显分层]]
 - [[E-douyin-newyear-festival-20261215|P0｜抖音商城发布2027年货节招商规则，12月15日启动报名]]
+- [[E-douyin-shop-account-rules-20261215|P1｜抖音店铺官方账号与授权号规则进入公示阶段，多账号经营边界进一步标准化]]

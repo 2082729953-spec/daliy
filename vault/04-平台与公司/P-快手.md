@@ -20,3 +20,4 @@ visibility: "public"
 - [[E-kuaishou-double12-brandads-20261126|P1｜快手磁力引擎：双12品牌广告指南组合AI问答样式、短剧中插与人群工具]]
 - [[E-kuaishou-yearend-shopping-festival-20261205|P1｜快手电商：年终购物狂欢节将消费券与原创短视频流量激励绑定]]
 - [[E-kuaishou-creator-false-claims-consultation-20261211|快手电商：征求达人虚假宣传细则修订意见，品牌合作话术需前置审查]]
+- [[E-kuaishou-harvest-jilin-20261215|P0｜快手“丰收中国·吉林站”组织158家商家与36位达人现场双选]]

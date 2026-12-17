@@ -17,3 +17,4 @@ visibility: "public"
 - [[E-tiktok-high-growth-30-20261209|P1｜TikTok发布High Growth 30：内容、搜索与自动投放覆盖从种草到线索成交]]
 - [[E-tiktokshop-canada-launch-20261209|P1｜TikTok Shop宣布2027年上半年进入加拿大，继续复制“内容—直播—交易”闭环]]
 - [[E-tiktokshop-sea-fee-guide-20261209|TikTok Shop东南亚五国费用指南：跨市场定价必须拆开佣金与交易手续费]]
+- [[E-tiktokshop-mexico-meganov-20261211|P1｜海外参考：TikTok Shop墨西哥把Buen Fin与黑五串成30天内容电商大促]]

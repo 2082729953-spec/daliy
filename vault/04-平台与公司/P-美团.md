@@ -31,3 +31,4 @@ visibility: "public"
 - [[E-meituan-intangible-food-commerce-20261201|P0｜美团：非遗美食专题、直播和商家工具联动，把文化内容转成到店经营入口]]
 - [[E-beijing-snow-instant-retail-supply-20261206|P0｜北京降雪：即时零售订单走高，平台同步启用保供、骑手免责与争议订单兜底]]
 - [[E-instant-retail-community-groupbuy-20261207|P0｜即时零售与社区团购边界松动：竞争从“快或省”转向商品、时效与履约方式组合]]
+- [[E-meituan-malicious-review-governance-20261214|P0｜美团治理恶意差评：月均拦截超60万条，异常评价前置拦截率达92%]]

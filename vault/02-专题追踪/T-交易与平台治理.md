@@ -175,3 +175,7 @@ visibility: "public"
 - [[E-wechatshop-content-affiliate-agreement-20261216|P0｜微信小店新版带货服务协议生效：渠道账号与主动展示机制更清晰]]
 - [[E-xhs-telecom-product-info-governance-20261215|P1｜小红书规范电信设备商品信息，12月15日起生效]]
 - [[E-1688-merchant-festival-20261215|P1｜1688商人节启动并进入返场，用“1元拿样”降低B2B首单门槛]]
+- [[E-kuaishou-harvest-jilin-20261215|P0｜快手“丰收中国·吉林站”组织158家商家与36位达人现场双选]]
+- [[E-1688-crossborder-semimanaged-20261215|P0｜1688公示跨境半托管服务，订单技术服务费拟按不含运费成交额的5%收取]]
+- [[E-douyin-shop-account-rules-20261215|P1｜抖音店铺官方账号与授权号规则进入公示阶段，多账号经营边界进一步标准化]]
+- [[E-tiktokshop-mexico-meganov-20261211|P1｜海外参考：TikTok Shop墨西哥把Buen Fin与黑五串成30天内容电商大促]]
