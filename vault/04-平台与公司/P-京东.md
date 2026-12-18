@@ -29,3 +29,4 @@ visibility: "public"
 - [[E-jd-import-partners-20261124|P1｜京东：深化进口直采与品牌合作，强化国内供给运营]]
 - [[E-jd-joyai-open-beta-20261203|P1｜京东：JoyAI取消邀请码，尝试把购物、外卖与生活服务转成可执行的AI入口]]
 - [[E-instant-retail-community-groupbuy-20261207|P0｜即时零售与社区团购边界松动：竞争从“快或省”转向商品、时效与履约方式组合]]
+- [[E-jdhealth-instant-retail-medwork-20261215|P1｜京东健康推出医药经营智能体Medwork，补齐即时零售商家从选品到售后的经营链路]]

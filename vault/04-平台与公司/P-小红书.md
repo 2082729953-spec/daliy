@@ -29,3 +29,4 @@ visibility: "public"
 - [[E-xiaohongshu-flash-rule-20261209|P0｜小红书：闪拍功能扩大支持类目，并以店铺分、保证金和违规记录控制准入]]
 - [[E-xhs-sample-service-rule-publicity-20261215|小红书新增样品服务管理规则进入公示，公示期至12月21日]]
 - [[E-xhs-telecom-product-info-governance-20261215|P1｜小红书规范电信设备商品信息，12月15日起生效]]
+- [[E-redme-local-life-expansion-20261217|P0｜“红美计划”被曝从医药扩至到餐、即时零售与酒旅，种草可直达美团交易]]

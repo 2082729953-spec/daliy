@@ -179,3 +179,6 @@ visibility: "public"
 - [[E-1688-crossborder-semimanaged-20261215|P0｜1688公示跨境半托管服务，订单技术服务费拟按不含运费成交额的5%收取]]
 - [[E-douyin-shop-account-rules-20261215|P1｜抖音店铺官方账号与授权号规则进入公示阶段，多账号经营边界进一步标准化]]
 - [[E-tiktokshop-mexico-meganov-20261211|P1｜海外参考：TikTok Shop墨西哥把Buen Fin与黑五串成30天内容电商大促]]
+- [[E-redme-local-life-expansion-20261217|P0｜“红美计划”被曝从医药扩至到餐、即时零售与酒旅，种草可直达美团交易]]
+- [[E-douyin-merchant-price-rule-20261217|P0｜抖音细化商家价格宣传治理：虚假折扣、低价SKU引流与物流造假纳入阶梯处置]]
+- [[E-wechatshop-experience-score-revision-20261217|P0｜微信小店公示体验分修订，服务、商品与物流指标继续成为流量经营底座]]

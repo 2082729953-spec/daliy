@@ -48,3 +48,4 @@ visibility: "public"
 - [[E-douyin-deposit-proposal-20261209|抖音拟调整部分类目保证金：高风险经营的资金门槛明显分层]]
 - [[E-douyin-newyear-festival-20261215|P0｜抖音商城发布2027年货节招商规则，12月15日启动报名]]
 - [[E-douyin-shop-account-rules-20261215|P1｜抖音店铺官方账号与授权号规则进入公示阶段，多账号经营边界进一步标准化]]
+- [[E-douyin-merchant-price-rule-20261217|P0｜抖音细化商家价格宣传治理：虚假折扣、低价SKU引流与物流造假纳入阶梯处置]]
