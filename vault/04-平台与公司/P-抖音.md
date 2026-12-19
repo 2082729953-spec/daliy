@@ -26,7 +26,7 @@ visibility: "public"
 - [[E-douyin-aftersales-dispute-20261130|P0｜抖音电商：发布售后争议处理总则，明确平台介入、举证与风险承担]]
 - [[E-douyin-yearend-newmerchant-20261127|P1｜抖音电商：年终狂欢季面向中小新商家开放专项政策]]
 - [[E-douyin-cps-serviceprovider-20261201|P0｜抖音电商：CPS全店分成自12月1日起仅定向开放，退款订单影响服务费结算]]
-- [[E-douyin-passive-service-20261201|P0｜抖音电商：量化消极客服与工单逾期处置，售后运营进入可考核阶段]]
+- [[E-douyin-passive-service-20261201|P0｜抖音更新商家消极服务与骚扰规则：辱骂最高赔300元，恶性骚扰最高赔1000元/次]]
 - [[E-douyin-dougao-ai-terminal-20261125|P1｜抖音生活服务：媒体称“豆糕”AI一体机把助播、核销、收银与经营问答放进门店]]
 - [[E-douyin-material-composition-20261202|P1｜抖音电商：更新商品材质成分治理，平台可结合交易与消费者反馈识别风险]]
 - [[E-douyin-inducement-review-governance-20261203|P1｜抖音电商：拟把利益诱导好评纳入虚假交易治理，评价运营不再只看数量]]
@@ -49,3 +49,4 @@ visibility: "public"
 - [[E-douyin-newyear-festival-20261215|P0｜抖音商城发布2027年货节招商规则，12月15日启动报名]]
 - [[E-douyin-shop-account-rules-20261215|P1｜抖音店铺官方账号与授权号规则进入公示阶段，多账号经营边界进一步标准化]]
 - [[E-douyin-merchant-price-rule-20261217|P0｜抖音细化商家价格宣传治理：虚假折扣、低价SKU引流与物流造假纳入阶梯处置]]
+- [[E-douyin-local-commission-denial-20261217|P0｜抖音生活服务否认“大范围涨佣”，称现行佣金政策保持稳定]]

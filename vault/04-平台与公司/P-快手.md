@@ -22,3 +22,4 @@ visibility: "public"
 - [[E-kuaishou-creator-false-claims-consultation-20261211|快手电商：征求达人虚假宣传细则修订意见，品牌合作话术需前置审查]]
 - [[E-kuaishou-harvest-jilin-20261215|P0｜快手“丰收中国·吉林站”组织158家商家与36位达人现场双选]]
 - [[E-kuaishou-ai-material-retargeting-20261214|P1｜快手上线AI素材追投培训：一句话可批量生成最多40个追投计划、800条素材]]
+- [[E-kuaishou-ghost-kitchen-penalty-20261217|P0｜快手因“幽灵外卖”被罚没4.17亿元，暂停新增网络餐饮外卖店铺3个月]]
