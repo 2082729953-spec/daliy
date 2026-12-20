@@ -50,3 +50,5 @@ visibility: "public"
 - [[E-douyin-shop-account-rules-20261215|P1｜抖音店铺官方账号与授权号规则进入公示阶段，多账号经营边界进一步标准化]]
 - [[E-douyin-merchant-price-rule-20261217|P0｜抖音细化商家价格宣传治理：虚假折扣、低价SKU引流与物流造假纳入阶梯处置]]
 - [[E-douyin-local-commission-denial-20261217|P0｜抖音生活服务否认“大范围涨佣”，称现行佣金政策保持稳定]]
+- [[E-wechatshop-apparel-incentive-20261218|P0｜微信小店服饰领航激励：货架费率降至1%，并向淘天、抖音成熟商家开放]]
+- [[E-douyin-global-flagship-assessment-proposal-20261219|P1｜抖音全球购拟新增旗舰店考核：跨境店铺身份将与持续经营表现绑定]]

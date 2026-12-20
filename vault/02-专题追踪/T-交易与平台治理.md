@@ -186,3 +186,6 @@ visibility: "public"
 - [[E-douyin-local-commission-denial-20261217|P0｜抖音生活服务否认“大范围涨佣”，称现行佣金政策保持稳定]]
 - [[E-jd-supply-platform-shipping-rule-20261218|P0｜京东货源平台发货规则生效：延迟超3天罚20元/单，超7天再按实付金额10%扣收]]
 - [[E-pdd-newyear-stockup-campaign-20261215|P1｜拼多多元旦大促设“囤货专区”，大规格商品获流量扶持但需满足SKU规范]]
+- [[E-wechatshop-apparel-incentive-20261218|P0｜微信小店服饰领航激励：货架费率降至1%，并向淘天、抖音成熟商家开放]]
+- [[E-douyin-global-flagship-assessment-proposal-20261219|P1｜抖音全球购拟新增旗舰店考核：跨境店铺身份将与持续经营表现绑定]]
+- [[E-dewu-local-service-entry-20261214|P1｜得物把生活服务升为首页一级入口：订单同比增超6倍，GMV同比增超7倍]]

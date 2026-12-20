@@ -33,3 +33,4 @@ visibility: "public"
 - [[E-instant-retail-community-groupbuy-20261207|P0｜即时零售与社区团购边界松动：竞争从“快或省”转向商品、时效与履约方式组合]]
 - [[E-meituan-malicious-review-governance-20261214|P0｜美团治理恶意差评：月均拦截超60万条，异常评价前置拦截率达92%]]
 - [[E-redme-local-life-expansion-20261217|P0｜“红美计划”被曝从医药扩至到餐、即时零售与酒旅，种草可直达美团交易]]
+- [[E-meituan-maiyaitian-antitrust-20261218|P0｜美团收购麦芽田获附条件批准：配送聚合必须保持独立、隔离数据并禁止差别待遇]]

@@ -46,3 +46,5 @@ visibility: "public"
 - [[E-meituan-malicious-review-governance-20261214|P0｜美团治理恶意差评：月均拦截超60万条，异常评价前置拦截率达92%]]
 - [[E-jdhealth-instant-retail-medwork-20261215|P1｜京东健康推出医药经营智能体Medwork，补齐即时零售商家从选品到售后的经营链路]]
 - [[E-kuaishou-ai-material-retargeting-20261214|P1｜快手上线AI素材追投培训：一句话可批量生成最多40个追投计划、800条素材]]
+- [[E-meituan-maiyaitian-antitrust-20261218|P0｜美团收购麦芽田获附条件批准：配送聚合必须保持独立、隔离数据并禁止差别待遇]]
+- [[E-google-gmp-december-drop-20261216|P0｜Google营销平台年度更新：零售媒体、代理式投放与SKU级闭环测量进一步合流]]

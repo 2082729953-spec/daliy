@@ -10,3 +10,4 @@ visibility: "public"
 
 - [[E-a7d30e0b934d7b7a|海外参考：Google调整激励广告最短奖励观看时长]]
 - [[E-google-ucp-youtube-ads-checkout-20261210|Google：UCP站内结账扩展至YouTube广告，广告与交易进一步合流]]
+- [[E-google-gmp-december-drop-20261216|P0｜Google营销平台年度更新：零售媒体、代理式投放与SKU级闭环测量进一步合流]]
