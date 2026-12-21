@@ -30,3 +30,4 @@ visibility: "public"
 - [[E-xhs-sample-service-rule-publicity-20261215|小红书新增样品服务管理规则进入公示，公示期至12月21日]]
 - [[E-xhs-telecom-product-info-governance-20261215|P1｜小红书规范电信设备商品信息，12月15日起生效]]
 - [[E-redme-local-life-expansion-20261217|P0｜“红美计划”被曝从医药扩至到餐、即时零售与酒旅，种草可直达美团交易]]
+- [[E-xhs-redshop-2027-service-fee-proposal-20261216|P0｜小红书征求2027年redshop出海服务费意见：多数一级类目10%，单笔封顶70元]]

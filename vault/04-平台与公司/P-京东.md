@@ -31,3 +31,4 @@ visibility: "public"
 - [[E-instant-retail-community-groupbuy-20261207|P0｜即时零售与社区团购边界松动：竞争从“快或省”转向商品、时效与履约方式组合]]
 - [[E-jdhealth-instant-retail-medwork-20261215|P1｜京东健康推出医药经营智能体Medwork，补齐即时零售商家从选品到售后的经营链路]]
 - [[E-jd-supply-platform-shipping-rule-20261218|P0｜京东货源平台发货规则生效：延迟超3天罚20元/单，超7天再按实付金额10%扣收]]
+- [[E-jd-global-risk-light-proposal-20261218|P0｜京东全球购拟用“风险诊断灯号”替代违规扣分：整改速度与重复触发次数进入经营管理]]

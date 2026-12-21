@@ -189,3 +189,8 @@ visibility: "public"
 - [[E-wechatshop-apparel-incentive-20261218|P0｜微信小店服饰领航激励：货架费率降至1%，并向淘天、抖音成熟商家开放]]
 - [[E-douyin-global-flagship-assessment-proposal-20261219|P1｜抖音全球购拟新增旗舰店考核：跨境店铺身份将与持续经营表现绑定]]
 - [[E-dewu-local-service-entry-20261214|P1｜得物把生活服务升为首页一级入口：订单同比增超6倍，GMV同比增超7倍]]
+- [[E-jd-global-risk-light-proposal-20261218|P0｜京东全球购拟用“风险诊断灯号”替代违规扣分：整改速度与重复触发次数进入经营管理]]
+- [[E-tmall-auto-offline-service-category-20261217|P0｜天猫新增“汽车线下门店服务”：2%软件服务费，并以销售额与体验分筛选供给]]
+- [[E-xhs-redshop-2027-service-fee-proposal-20261216|P0｜小红书征求2027年redshop出海服务费意见：多数一级类目10%，单笔封顶70元]]
+- [[E-amazon-audible-sponsored-products-ga-20261217|P1｜Amazon把Sponsored Products正式带入Audible：既有竞价和定向自动扩展到音频消费场景]]
+- [[E-1688-batch-shipping-calculation-20261218|P1｜1688拟调整同批次订单运费：同店同模板拆单合并计重，只收一次首重]]
