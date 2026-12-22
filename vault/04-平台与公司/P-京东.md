@@ -32,3 +32,4 @@ visibility: "public"
 - [[E-jdhealth-instant-retail-medwork-20261215|P1｜京东健康推出医药经营智能体Medwork，补齐即时零售商家从选品到售后的经营链路]]
 - [[E-jd-supply-platform-shipping-rule-20261218|P0｜京东货源平台发货规则生效：延迟超3天罚20元/单，超7天再按实付金额10%扣收]]
 - [[E-jd-global-risk-light-proposal-20261218|P0｜京东全球购拟用“风险诊断灯号”替代违规扣分：整改速度与重复触发次数进入经营管理]]
+- [[E-local-delivery-ue-ubs-20261221|P0｜瑞银渠道估算：11月美团外卖日均约7400万单，竞争焦点从补贴规模转向单位经济]]

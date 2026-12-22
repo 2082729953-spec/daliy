@@ -34,3 +34,4 @@ visibility: "public"
 - [[E-meituan-malicious-review-governance-20261214|P0｜美团治理恶意差评：月均拦截超60万条，异常评价前置拦截率达92%]]
 - [[E-redme-local-life-expansion-20261217|P0｜“红美计划”被曝从医药扩至到餐、即时零售与酒旅，种草可直达美团交易]]
 - [[E-meituan-maiyaitian-antitrust-20261218|P0｜美团收购麦芽田获附条件批准：配送聚合必须保持独立、隔离数据并禁止差别待遇]]
+- [[E-local-delivery-ue-ubs-20261221|P0｜瑞银渠道估算：11月美团外卖日均约7400万单，竞争焦点从补贴规模转向单位经济]]

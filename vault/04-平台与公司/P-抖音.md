@@ -52,3 +52,4 @@ visibility: "public"
 - [[E-douyin-local-commission-denial-20261217|P0｜抖音生活服务否认“大范围涨佣”，称现行佣金政策保持稳定]]
 - [[E-wechatshop-apparel-incentive-20261218|P0｜微信小店服饰领航激励：货架费率降至1%，并向淘天、抖音成熟商家开放]]
 - [[E-douyin-global-flagship-assessment-proposal-20261219|P1｜抖音全球购拟新增旗舰店考核：跨境店铺身份将与持续经营表现绑定]]
+- [[E-douyin-product-info-rule-publicity-20261221|P1｜抖音电商更新商品信息发布规范：标题、属性与行业要求集中治理，违规可被减曝或拦截]]

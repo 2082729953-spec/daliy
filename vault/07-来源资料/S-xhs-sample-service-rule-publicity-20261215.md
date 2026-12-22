@@ -1,21 +1,21 @@
 ---
 type: "source"
-title: "小红书新增样品服务管理规则进入公示，公示期至12月21日｜来源"
+title: "P0｜小红书样品服务规则今日生效：免费拿样、先买后退、优惠买样进入统一履约管理｜来源"
 visibility: "public"
-url: "https://school.xiaohongshu.com/rule/list/134?jumpFrom=school&uba_index=2&uba_pre=8.RuleCenter..1742063775696"
+url: "https://school.xiaohongshu.com/rule/detail/120000"
 published_date: "2026-12-15"
-verification_status: "已核实｜小红书电商学习中心官方列表"
+verification_status: "已核实-官方原文"
 ---
 
-# 小红书新增样品服务管理规则进入公示，公示期至12月21日｜来源
+# P0｜小红书样品服务规则今日生效：免费拿样、先买后退、优惠买样进入统一履约管理｜来源
 
 ## 原文链接
 
-https://school.xiaohongshu.com/rule/list/134?jumpFrom=school&uba_index=2&uba_pre=8.RuleCenter..1742063775696
+https://school.xiaohongshu.com/rule/detail/120000
 
 ## 核实状态
 
-已核实｜小红书电商学习中心官方列表
+已核实-官方原文
 
 迁入来源链接不等于重新核实。本卡没有录入逐字引语。
 
