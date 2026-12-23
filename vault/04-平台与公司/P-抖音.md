@@ -53,3 +53,5 @@ visibility: "public"
 - [[E-wechatshop-apparel-incentive-20261218|P0｜微信小店服饰领航激励：货架费率降至1%，并向淘天、抖音成熟商家开放]]
 - [[E-douyin-global-flagship-assessment-proposal-20261219|P1｜抖音全球购拟新增旗舰店考核：跨境店铺身份将与持续经营表现绑定]]
 - [[E-douyin-product-info-rule-publicity-20261221|P1｜抖音电商更新商品信息发布规范：标题、属性与行业要求集中治理，违规可被减曝或拦截]]
+- [[E-douyin-prohibited-goods-rule-publicity-20261222|P0｜抖音公示禁售商品与信息处置细则更新：侵权商品纳入风险分层，行业禁售清单集中治理]]
+- [[E-douyin-prohibited-rule-operationalization-20261222|P1｜抖音禁售规则覆盖推广与直播场景：投放运营需把商品准入、素材表达与达人分享统一审核]]

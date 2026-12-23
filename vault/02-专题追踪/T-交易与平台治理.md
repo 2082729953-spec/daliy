@@ -198,3 +198,6 @@ visibility: "public"
 - [[E-samr-livecommerce-ad-guidelines-proposal-20261218|P0｜市场监管总局就三份直播电商广告监管指南征求意见：投放与内容运营需前置建立责任清单]]
 - [[E-douyin-product-info-rule-publicity-20261221|P1｜抖音电商更新商品信息发布规范：标题、属性与行业要求集中治理，违规可被减曝或拦截]]
 - [[E-amazon-primevideo-mobile-iva-20261215|P1｜海外参考：Amazon把Prime Video互动视频广告扩展至移动端，可边看边加购]]
+- [[E-douyin-prohibited-goods-rule-publicity-20261222|P0｜抖音公示禁售商品与信息处置细则更新：侵权商品纳入风险分层，行业禁售清单集中治理]]
+- [[E-tencent-admuse-video-open-source-20261219|P1｜腾讯开源AdMuse Video：把广告拍法、人物与后期效果封装为可编辑Agent资产]]
+- [[E-douyin-prohibited-rule-operationalization-20261222|P1｜抖音禁售规则覆盖推广与直播场景：投放运营需把商品准入、素材表达与达人分享统一审核]]

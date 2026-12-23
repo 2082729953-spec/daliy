@@ -48,3 +48,5 @@ visibility: "public"
 - [[E-kuaishou-ai-material-retargeting-20261214|P1｜快手上线AI素材追投培训：一句话可批量生成最多40个追投计划、800条素材]]
 - [[E-meituan-maiyaitian-antitrust-20261218|P0｜美团收购麦芽田获附条件批准：配送聚合必须保持独立、隔离数据并禁止差别待遇]]
 - [[E-google-gmp-december-drop-20261216|P0｜Google营销平台年度更新：零售媒体、代理式投放与SKU级闭环测量进一步合流]]
+- [[E-stagwell-mobian-agent-ads-20261221|P0｜Stagwell把Agent Ads接入媒介采购平台：广告受众从真人扩展到AI代理]]
+- [[E-amazon-instinct-alexa-shopping-20261221|P0｜Amazon向第三方AI助手开放商品发现：Instinct调用Alexa for Shopping推荐，交易仍回流Amazon]]
