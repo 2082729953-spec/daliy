@@ -200,4 +200,4 @@ visibility: "public"
 - [[E-amazon-primevideo-mobile-iva-20261215|P1｜海外参考：Amazon把Prime Video互动视频广告扩展至移动端，可边看边加购]]
 - [[E-douyin-prohibited-goods-rule-publicity-20261222|P0｜抖音公示禁售商品与信息处置细则更新：侵权商品纳入风险分层，行业禁售清单集中治理]]
 - [[E-tencent-admuse-video-open-source-20261219|P1｜腾讯开源AdMuse Video：把广告拍法、人物与后期效果封装为可编辑Agent资产]]
-- [[E-douyin-prohibited-rule-operationalization-20261222|P1｜抖音禁售规则覆盖推广与直播场景：投放运营需把商品准入、素材表达与达人分享统一审核]]
+- [[E-google-commerce-audiences-policy-20261218|P1｜Google将Commerce Audiences要求独立成广告政策：零售商数据带来的流量必须回流其域名]]
