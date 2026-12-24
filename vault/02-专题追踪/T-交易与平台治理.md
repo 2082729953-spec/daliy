@@ -201,3 +201,7 @@ visibility: "public"
 - [[E-douyin-prohibited-goods-rule-publicity-20261222|P0｜抖音公示禁售商品与信息处置细则更新：侵权商品纳入风险分层，行业禁售清单集中治理]]
 - [[E-tencent-admuse-video-open-source-20261219|P1｜腾讯开源AdMuse Video：把广告拍法、人物与后期效果封装为可编辑Agent资产]]
 - [[E-google-commerce-audiences-policy-20261218|P1｜Google将Commerce Audiences要求独立成广告政策：零售商数据带来的流量必须回流其域名]]
+- [[E-instant-retail-coldwave-capacity-20261223|P0｜寒潮时即时零售配送承压，淘宝闪购回应延时、缩圈与配送补贴]]
+- [[E-douyin-merchant-severe-marketing-20261223|P0｜抖音电商更新严重违规营销细则，实物捆绑长期权益须展示授权]]
+- [[E-oceanengine-idle-ad-account-20261221|P1｜巨量营销上线闲置账户能力，预告1月4日调整账户额度管理]]
+- [[E-google-shopping-smart-bidding-exploration-20261217|P1｜Google 购物广告拟继承组合出价的探索设置，投手需重看 ROAS 容差]]

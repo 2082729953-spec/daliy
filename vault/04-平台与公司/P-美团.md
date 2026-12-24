@@ -35,3 +35,5 @@ visibility: "public"
 - [[E-redme-local-life-expansion-20261217|P0｜“红美计划”被曝从医药扩至到餐、即时零售与酒旅，种草可直达美团交易]]
 - [[E-meituan-maiyaitian-antitrust-20261218|P0｜美团收购麦芽田获附条件批准：配送聚合必须保持独立、隔离数据并禁止差别待遇]]
 - [[E-local-delivery-ue-ubs-20261221|P0｜瑞银渠道估算：11月美团外卖日均约7400万单，竞争焦点从补贴规模转向单位经济]]
+- [[E-instant-retail-coldwave-capacity-20261223|P0｜寒潮时即时零售配送承压，淘宝闪购回应延时、缩圈与配送补贴]]
+- [[E-meituan-xiaomei-personal-agent-launch-20261221|P0｜美团“小美”上线，外卖、商超和到店订座接入同一对话入口]]

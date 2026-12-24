@@ -50,3 +50,4 @@ visibility: "public"
 - [[E-google-gmp-december-drop-20261216|P0｜Google营销平台年度更新：零售媒体、代理式投放与SKU级闭环测量进一步合流]]
 - [[E-stagwell-mobian-agent-ads-20261221|P0｜Stagwell把Agent Ads接入媒介采购平台：广告受众从真人扩展到AI代理]]
 - [[E-amazon-instinct-alexa-shopping-20261221|P0｜Amazon向第三方AI助手开放商品发现：Instinct调用Alexa for Shopping推荐，交易仍回流Amazon]]
+- [[E-meituan-xiaomei-personal-agent-launch-20261221|P0｜美团“小美”上线，外卖、商超和到店订座接入同一对话入口]]

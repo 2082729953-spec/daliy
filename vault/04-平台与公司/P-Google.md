@@ -12,3 +12,4 @@ visibility: "public"
 - [[E-google-ucp-youtube-ads-checkout-20261210|Google：UCP站内结账扩展至YouTube广告，广告与交易进一步合流]]
 - [[E-google-gmp-december-drop-20261216|P0｜Google营销平台年度更新：零售媒体、代理式投放与SKU级闭环测量进一步合流]]
 - [[E-google-commerce-audiences-policy-20261218|P1｜Google将Commerce Audiences要求独立成广告政策：零售商数据带来的流量必须回流其域名]]
+- [[E-google-shopping-smart-bidding-exploration-20261217|P1｜Google 购物广告拟继承组合出价的探索设置，投手需重看 ROAS 容差]]

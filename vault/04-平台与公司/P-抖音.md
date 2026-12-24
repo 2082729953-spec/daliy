@@ -54,3 +54,4 @@ visibility: "public"
 - [[E-douyin-global-flagship-assessment-proposal-20261219|P1｜抖音全球购拟新增旗舰店考核：跨境店铺身份将与持续经营表现绑定]]
 - [[E-douyin-product-info-rule-publicity-20261221|P1｜抖音电商更新商品信息发布规范：标题、属性与行业要求集中治理，违规可被减曝或拦截]]
 - [[E-douyin-prohibited-goods-rule-publicity-20261222|P0｜抖音公示禁售商品与信息处置细则更新：侵权商品纳入风险分层，行业禁售清单集中治理]]
+- [[E-douyin-merchant-severe-marketing-20261223|P0｜抖音电商更新严重违规营销细则，实物捆绑长期权益须展示授权]]
