@@ -1,21 +1,21 @@
 ---
 type: "source"
-title: "P0｜抖音商城发布2027年货节招商规则，12月15日启动报名｜来源"
+title: "P0｜抖音商城年货节补充直播档期，超值天团排期为1月8日至29日｜来源"
 visibility: "public"
-url: "https://school.jinritemai.com/doudian/web/rules/11594?tabKey=rules"
-published_date: "2026-12-15"
-verification_status: "部分核实｜抖音电商官方规则中心确认标题和发布日期；报名门槛与玩法细节来自服务商转述，最终以抖店后台为准"
+url: "https://school.jinritemai.com/doudian/web/article/aJv2wq5XVssB"
+published_date: "2026-12-24"
+verification_status: "部分核实｜官方规则中心日期与官方正文检索快照交叉核对，直接入口未展开，复用原招商事件ID"
 ---
 
-# P0｜抖音商城发布2027年货节招商规则，12月15日启动报名｜来源
+# P0｜抖音商城年货节补充直播档期，超值天团排期为1月8日至29日｜来源
 
 ## 原文链接
 
-https://school.jinritemai.com/doudian/web/rules/11594?tabKey=rules
+https://school.jinritemai.com/doudian/web/article/aJv2wq5XVssB
 
 ## 核实状态
 
-部分核实｜抖音电商官方规则中心确认标题和发布日期；报名门槛与玩法细节来自服务商转述，最终以抖店后台为准
+部分核实｜官方规则中心日期与官方正文检索快照交叉核对，直接入口未展开，复用原招商事件ID
 
 迁入来源链接不等于重新核实。本卡没有录入逐字引语。
 
