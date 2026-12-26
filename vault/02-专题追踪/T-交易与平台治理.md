@@ -209,3 +209,8 @@ visibility: "public"
 - [[E-amap-shanghai-taxi-20261224|P1｜高德聚合巡游车供给，“上海的士”支持打表或线上计价]]
 - [[E-mofcom-online-retail-jan-nov-20261223|P1｜商务部发布前11月电商数据，网上餐饮零售额增长13.1%]]
 - [[E-google-meridian-time-varying-media-20261218|P1｜Google Meridian 2.3.0 支持按阶段估计媒体效果]]
+- [[E-xhs-wechat-miniapp-direct-20261223|P0｜小红书种草直达连接微信小程序，笔记到预约和支付可做跨端归因]]
+- [[E-qianchuan-service-terms-20261224|P1｜巨量千川更新服务协议，2027年1月1日生效]]
+- [[E-pdd-kids-textile-standard-20261223|P1｜拼多多开展童装纺织品治理，自查标签、绳带和安全类别]]
+- [[E-dt-instant-retail-annual-report-20261222|P1｜外卖年度观察给出非节日鲜花和小规格甜品选品信号]]
+- [[E-samr-ecommerce-credit-standards-20261221|P1｜两项电商信用推荐性国标修订，细化卖方信息展示与核验]]
